@@ -1,0 +1,92 @@
+[
+    {
+        "id" : 1,
+        "name": "Bancha",
+        "image": "/assets/images/bancha.jpg",
+        "price": "$3.40",
+        "rating": "4.9",
+        "votes": 24,
+        "popular": true,
+        "avaliable": true
+    },
+    {
+        "id" : 2,
+        "name": "Earl Grey",
+        "image": "/assets/images/earl-grey.jpg",
+        "price": "$5.20",
+        "rating": "4.4",
+        "votes": 87,
+        "popular": true,
+        "avaliable": true
+    },
+    {
+        "id" : 3,
+        "name": "Evergreen",
+        "image": "/assets/images/evergreen.jpg",
+        "price": "$2.55",
+        "rating": "4.7",
+        "votes": 9,
+        "popular": false,
+        "avaliable": true
+    },
+    {
+        "id" : 4,
+        "name": "Gabalong Organic",
+        "image": "/assets/images/gabalong-organic.jpg",
+        "price": "$5.00",
+        "rating": "4.9",
+        "votes": 23,
+        "popular": false,
+        "avaliable": true
+    },
+    {
+        "id" : 5,
+        "name": "Genmaicha",
+        "image": "/assets/images/genmaicha.jpg",
+        "price": "$2.74",
+        "rating": "4.2",
+        "votes": 101,
+        "popular": false,
+        "avaliable": false
+    },
+    {
+        "id" : 6,
+        "name": "Gyokuro Asahi",
+        "image": "/assets/images/gyokuro-asahi.jpg",
+        "price": "$2.99",
+        "rating": "0",
+        "votes": 38,
+        "popular": false,
+        "avaliable": true
+    },
+    {
+        "id" : 7,
+        "name": "Bai Mu Dan",
+        "image": "/assets/images/bai-mu-dan.jpg",
+        "price": "$6.00",
+        "rating": "3.9",
+        "votes": 92,
+        "popular": false,
+        "avaliable": true
+    },
+    {
+        "id" : 8,
+        "name": "Longjing",
+        "image": "/assets/images/longjing.jpg",
+        "price": "$1.60",
+        "rating": "4.8",
+        "votes": 20,
+        "popular": true,
+        "avaliable": false
+    },
+    {
+        "id" : 9,
+        "name": "Hojicha",
+        "image": "/assets/images/hojicha.jpg",
+        "price": "$1.20",
+        "rating": "4.6",
+        "votes": 34,
+        "popular": false,
+        "avaliable": false
+    }
+]
